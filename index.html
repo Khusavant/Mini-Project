@@ -4,6 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Laundry Wallah</title>
+    <style>
+        body { max-width: 48rem; margin: 1rem auto; padding: 0 1rem; }
+        table { border-collapse: collapse; }
+        th, td { border: 1px solid; padding: 0.4rem; text-align: left; }
+        label { display: block; margin-top: 0.75rem; }
+        input { box-sizing: border-box; max-width: 100%; font: inherit; }
+        input[type="submit"] { display: block; margin-top: 1rem; }
+    </style>
 </head>
 <body>
 <!-- Header Section -->
@@ -12,15 +20,12 @@
             Welcome to Laundry Wallah
         </h1>
     </header>
+    <main>
 <!-- About Section  -->
     <section>
         <p>
-            Welcome to Laundry Wallah / Laundry Mart, your one-stop solution for all your laundry needs. Our dedicated team ensures top-notch service, providing a hassle-frec and efficient laundry experience. With a focus on quality and customer satisfaction, we take care of your garments as if they were our own.
+            Welcome to Laundry Wallah / Laundry Mart, your one-stop solution for all your laundry needs. Our dedicated team ensures top-notch service, providing a hassle-free and efficient laundry experience. With a focus on quality and customer satisfaction, we take care of your garments as if they were our own.
         </p>
-    </section>
-<!-- Image Section  -->
-    <section>
-        <img src="https://media.npr.org/assets/img/2023/09/29/gettyimages-1486049233_wide-3728a037d629dc221128598a3357c2cd0f4c71ec.jpeg?s=1100&c=50&f=jpeg" height="200" alt="Laundry Wallah">
     </section>
 <!-- Services Section  -->
     <section>
@@ -35,14 +40,14 @@
             <li>More</li>
         </ol>
     </section>
-<!-- Price Lest Section  -->
+<!-- Price List Section  -->
     <section>
         <h2>Price List</h2>
-        <table border="" style="text-align: center;padding-inline-start: 2px;">
+        <table>
             <thead>
                 <tr>
-                    <th>Services</th>
-                    <th>Price (Per Cloth)</th>
+                    <th scope="col">Services</th>
+                    <th scope="col">Price (Per Cloth)</th>
                 </tr>
             </thead>
             <tbody>
@@ -52,7 +57,7 @@
                 </tr>
                 <tr>
                     <td>Ironing and Folding</td>
-                    <td>$05.00</td>
+                    <td>$5.00</td>
                 </tr>
             </tbody>
         </table>
@@ -72,10 +77,10 @@
         <noscript>Enable JavaScript to try the booking preview.</noscript>
         <p id="booking-status" role="status"></p>
     </section>
-<!-- Footer Section  -->
-    <section>
+    </main>
+    <footer>
         <p>Contact us at: <a href="mailto:info@laundrywallah.com">info@laundrywallah.com</a></p>
-    </section>
+    </footer>
     <script>
         const booking = document.getElementById('booking');
         const bookingStatus = document.getElementById('booking-status');
