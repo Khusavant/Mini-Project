@@ -60,19 +60,31 @@
 <!-- Book Now Section  -->
     <section>
         <h2>Book Now</h2>
-        <form action="#">
+        <form id="booking" hidden>
             <label for="u_Name">User's name</label>
-            <input type="text" name="u_Name" id="u_Name" required>
+            <input type="text" autocomplete="name" id="u_Name" required>
             <label for="email">Email</label>
-            <input type="text" name="email" id="email" required>
+            <input type="email" autocomplete="email" id="email" required>
             <label for="phone">Phone</label>
-            <input type="number" name="phone" id="phone" required>
-            <input type="submit" value="Submit">
+            <input type="tel" autocomplete="tel" id="phone" required>
+            <input type="submit" value="Preview booking">
         </form>
+        <noscript>Enable JavaScript to try the booking preview.</noscript>
+        <p id="booking-status" role="status"></p>
     </section>
 <!-- Footer Section  -->
     <section>
         <p>Contact us at: <a href="mailto:info@laundrywallah.com">info@laundrywallah.com</a></p>
     </section>
+    <script>
+        const booking = document.getElementById('booking');
+        const bookingStatus = document.getElementById('booking-status');
+
+        booking.addEventListener('submit', function (event) {
+            event.preventDefault();
+            bookingStatus.textContent = 'Preview complete. No booking was sent.';
+        });
+        booking.hidden = false;
+    </script>
 </body>
 </html>
